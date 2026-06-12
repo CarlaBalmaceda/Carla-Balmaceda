@@ -1,6 +1,6 @@
 # ¡Hola, soy Carla! 👋
 
-Apasioanda por la tecnología, la automatización y la optimización de procesos. Actualmente me encuentro cursando la carrera de **Ingeniería en Sistemas de Información** en la Universidad Tecnológica Nacional (UTN FRC) y desarrollándome como **Junior DevOps Engineer**.
+Apasionada por la tecnología, la automatización y la optimización de procesos. Actualmente me encuentro cursando la carrera de **Ingeniería en Sistemas de Información** en la Universidad Tecnológica Nacional (UTN FRC) y desarrollándome como **Junior DevOps Engineer**.
 
 Tengo un fuerte enfoque en la cultura DevOps, la infraestructura como código, la observabilidad y la mejora continua, buscando siempre alinear las soluciones técnicas con los objetivos de negocio.
 
@@ -41,5 +41,5 @@ Gran parte de mi trabajo con infraestructura y automatización fue desarrollado 
 
 ¡Siempre abierta a charlar sobre infraestructura, automatización o colaborar en proyectos interesantes!
 
-- 💼 **LinkedIn:** [www.linkedin.com/in/carla-thaís-balmaceda-fraire-007724251)
-- 📧 **Email:** [carlabalmacedaf@gmail.com)
+- 💼 **LinkedIn:** [www.linkedin.com/in/carla-thaís-balmaceda-fraire-007724251]
+- 📧 **Email:** [carlabalmacedaf@gmail.com]
